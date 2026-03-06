@@ -1,0 +1,48 @@
+guestpulse/
+│
+├── app/
+│   ├── (marketing)/page.tsx
+│   ├── (auth)/
+│   │   ├── login/page.tsx
+│   │   ├── login/actions.ts
+│   │   └── signup/page.tsx
+│   │
+│   ├── auth/callback/route.ts
+│   │
+│   ├── dashboard/
+│   │   ├── page.tsx
+│   │   ├── reviews/page.tsx
+│   │   ├── integrations/page.tsx
+│   │   └── billing/page.tsx
+│   │
+│   └── api/
+│       ├── ai/reply/route.ts
+│       ├── reviews/
+│       │   ├── sync/route.ts
+│       │   └── reply/route.ts
+│       ├── stripe/webhook/route.ts
+│       └── providers/google/connect/route.ts
+│
+├── components/
+│   └── dashboard/review-card.tsx
+│
+├── lib/
+│   ├── supabase/server.ts
+│   ├── stripe/index.ts
+│   ├── reviews/upsert.ts
+│   └── providers/
+│       ├── types.ts
+│       ├── registry.ts
+│       ├── google.ts
+│       ├── booking.ts
+│       ├── expedia.ts
+│       ├── tripadvisor.ts
+│       ├── hotelbeds.ts
+│       └── tripcom.ts
+│
+├── supabase/
+│   └── schema.sql
+│
+├── middleware.ts
+├── package.json
+└── .env.local
